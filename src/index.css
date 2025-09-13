@@ -1,0 +1,85 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+html,
+body {
+    overflow-x: hidden;
+}
+
+.navbar-custom {
+    border-bottom: 1px solid black;
+}
+
+.menu-sm {
+    margin-top: 224px;
+    border: 1px solid #000000;
+    border-top: none;
+}
+
+.footer {
+    top: auto;
+    position: relative;
+    background-color: black;
+}
+
+.card-game {
+    width: 300px;
+    height: 380px;
+    border: 1px solid #000000;
+    border-radius: 10px;
+}
+
+.card-game:hover {
+    transition: 0.5s ease-in-out;
+}
+
+.account-dropdown {
+    border: 1px solid #000000;
+    border-top: none;
+    margin-top: 23px;
+}
+
+.input-bordered {
+    border-radius: 50px;
+}
+
+.btn-search {
+    border-radius: 50px;
+}
+
+.style-searchbar-filter {
+    border-bottom: 1px solid #8fcffa49;
+    width: 91%;
+    margin: 0 auto;
+}
+
+.genres-button {
+    background: linear-gradient(90deg, rgba(147, 51, 234, 1) 0%, rgb(85, 188, 247) 100%);
+    color: #ffffff;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    height: 2.5rem;
+    border: none;
+}
+
+.genres-button::marker {
+    display: none;
+}
+
+.genres-button::after {
+    content: '▼';
+    display: inline-block;
+    margin-left: 8px;
+    transition: transform 0.3s ease;
+    transform: rotate(-90deg);
+}
+
+details[open] .genres-button::after {
+    transform: rotate(0deg);
+}
+
+.LoginBorder {
+    border-bottom: 1px solid #ffffff;
+    padding: 0.5rem 1rem;
+}

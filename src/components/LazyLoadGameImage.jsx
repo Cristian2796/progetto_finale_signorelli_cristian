@@ -1,0 +1,12 @@
+import { LazyLoadImage } from "react-lazy-load-image-component";
+import "react-lazy-load-image-component/src/effects/blur.css";
+
+export default function LazyLoadGameImage({ image }) {
+    return (
+        <LazyLoadImage
+            alt="game image"
+            effect="blur"
+            src={image || "https://via.placeholder.com/300x200?text=No+Image"}
+        />
+    );
+}
